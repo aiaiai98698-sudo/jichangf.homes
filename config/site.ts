@@ -27,8 +27,11 @@ export const SITE_CONFIG = {
   telegramUrl: 'https://t.me/XXFF555333',
   watermarkText: '机场翻 JichangF · jichangf.homes',
   copyrightYear: 2026,
-  // 开发阶段默认关闭收录；仅在受控生产候选校验/正式发布授权时通过 SITE_INDEXABLE=true 切换
-  indexable: process.env.SITE_INDEXABLE === 'true',
+  // 生产上线默认开启收录（indexable: true）；仅在临时测试或预览分支通过 SITE_INDEXABLE=false 或 INDEXABLE=false 锁定
+  indexable:
+    typeof process !== 'undefined'
+      ? process.env.SITE_INDEXABLE !== 'false' && process.env.INDEXABLE !== 'false'
+      : true,
   language: 'zh-CN',
   themeTokens: {
     bgPage: '#FCFAF6',

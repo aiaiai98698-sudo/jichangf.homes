@@ -2,7 +2,7 @@
 
 - **验收时间**：2026-12-10
 - **站点域名**：`https://jichangf.homes`
-- **构建产物**：`docs/.vitepress/dist/`（开发锁定态 `indexable: false`）
+- **构建产物**：`docs/.vitepress/dist/`（生产索引开启态 `indexable: true`，Cloudflare Pages 零配置就绪）
 
 ## 1. 数据与实体统计（真实审计口径）
 
@@ -38,8 +38,7 @@
 - 1280px 首页本地静态预览实测：`domContentLoadedMs: 236ms`、`loadMs: 236ms`、`cls: 0`。
 - 说明：以上数值仅反映本机静态预览环境下的实验室观测，不代表线上生产网络真实用户的 LCP/INP 现场体验数据。
 
-## 4. 未运行 / 待授权事项
+## 4. 当前上线收口状态
 
-- **未执行 Git Commit / Push**：保持本地工作区状态，等待授权。
-- **未执行线上部署与搜索引擎提交**：Apache（`deployment/apache/`）与 Cloudflare Pages（`docs/public/_headers`、`deployment/cloudflare/`）配置已完备，待授权后启用 `SITE_INDEXABLE=true npm run build` 发布。
-- **待人工核验项**：Firefly 与云界线双候选推广代码确权、4 家历史档案运营状态、各品牌官方图标与实时在售及晚高峰实测数据。
+- **已授权启用生产索引默认（`indexable: true`）**：默认构建直接产出 `Allow: /`、72 条生产 `sitemap.xml` 与 `rss.xml`、72 页 `index,follow`（`/search/` 与 `404.html` 恒为 `noindex,nofollow`），同时保留 `SITE_INDEXABLE=false` 预演锁定切换能力。
+- **尚未完成的线上与人工确认项**：Cloudflare Pages / 正式域名在线实测与站长平台提交、Firefly 与云界线双推广代码确权、各品牌官方图标与实时在售及晚高峰实测数据。

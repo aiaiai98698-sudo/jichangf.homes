@@ -8,8 +8,8 @@
     <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square" alt="TypeScript 5.9" width="106" height="20" />
     <img src="https://img.shields.io/badge/Node-%3E%3D20%20(.node--version%2022)-339933?style=flat-square" alt="Node 22" width="168" height="20" />
     <img src="https://img.shields.io/badge/Pagefind-%E4%B8%AD%E6%96%87%2050%2C872%20%E8%AF%8D-E9A36F?style=flat-square" alt="Pagefind 50,872 词" width="136" height="20" />
-    <img src="https://img.shields.io/badge/SEO%2FGEO%2FAEO-Local%20Pass%20(100%2F100%20%E6%9A%82%E5%AE%9A)-2E7D32?style=flat-square" alt="SEO/GEO/AEO Local Pass" width="184" height="20" />
-    <img src="https://img.shields.io/badge/Indexable-false%20(%E5%BC%80%E5%8F%91%E9%94%81%E5%AE%9A)-786D8A?style=flat-square" alt="Indexable false" width="150" height="20" />
+    <img src="https://img.shields.io/badge/SEO%2FGEO%2FAEO-Pass%20(100%2F100%20%E6%9A%82%E5%AE%9A)-2E7D32?style=flat-square" alt="SEO/GEO/AEO Pass" width="166" height="20" />
+    <img src="https://img.shields.io/badge/Indexable-true%20(%E7%94%9F%E4%BA%A7%E5%B0%B1%E7%BB%AA)-433568?style=flat-square" alt="Indexable true" width="150" height="20" />
   </p>
   <p>中文机场推荐 · 品牌深度评测 · 同口径套餐比较 · 换机场替代研究 · 全平台客户端与网络生活知识门户</p>
 </div>
@@ -96,7 +96,7 @@
 │   ├── guides/ & clients/           # F-Guide 入门指南、六大系统客户端、网络百科与故障诊断
 │   ├── ai/ & resources/             # F-Free 45 份 AI 工具中心与 48 份免费资源分享
 │   ├── search/ & sitemap/           # Pagefind 全站搜索页（生产态 noindex）与 HTML 网站地图
-│   └── public/                      # 原创 SVG Logo、8 张定制 1200×630 OG PNG 与 Cloudflare _headers
+│   └── public/                      # 原创 SVG Logo、8 张定制 OG PNG、生产 robots.txt 与 Cloudflare _headers
 ├── deployment/
 │   ├── apache/                      # 首选 Apache 2.4 (.htaccess + VirtualHost + DEPLOY-APACHE.md)
 │   └── cloudflare/                  # 备用 Cloudflare Pages DEPLOY-CLOUDFLARE.md
@@ -111,10 +111,10 @@
 # 1. 安装依赖
 npm install
 
-# 2. 启动热更新本地开发（默认 indexable: false）
+# 2. 启动热更新本地开发
 npm run dev
 
-# 3. 执行静态构建 + Pagefind 中文分词索引 + robots/sitemap/rss 生成
+# 3. 执行生产静态构建 + Pagefind 中文分词索引 + robots/sitemap/rss 生成（默认 indexable: true）
 npm run build
 
 # 4. 本地静态产物预览（默认端口 4173）
@@ -123,7 +123,7 @@ npm run preview
 # 5. 全量工程回归验收（TS 类型检查 + 构建 + 数据/内容/双态SEO + 10 视口 Playwright E2E）
 npm run verify
 
-# 6. 上线前四重技术网关检测（自动隔离构建 SITE_INDEXABLE=true 生产候选产物核验）
+# 6. 上线前四重技术网关检测（覆盖生产包 + 反向锁定校验）
 npm run audit:prelaunch
 
 # 7. IndexNow 增量通知工具（默认安全 --dry-run，不发送外网请求）
@@ -134,13 +134,14 @@ npm run indexnow
 
 ## SEO / GEO / AEO 与双平台部署准备
 
-- **分环境索引隔离**：开发预览默认保持 `indexable: false`（输出 `noindex,nofollow` 与 `Disallow: /`）；获得正式上线授权后通过 `SITE_INDEXABLE=true npm run build` 产出生产包：
-  - `sitemap.xml` 自动收敛为 **72 条**规范可索引 URL（自动排除 `404.html` 与 `noindex` 的 `/search/` 页面，带真实 `YYYY-MM-DD` `<lastmod>`）；
+- **生产就绪默认策略（`indexable: true`）**：仓库已默认开启生产索引（可通过 `SITE_INDEXABLE=false` 或 `INDEXABLE=false` 在测试或 Cloudflare Preview 分支临时锁定为 `noindex`）：
+  - `sitemap.xml` 自动生成 **72 条**规范可索引 HTTPS URL（自动排除 `404.html` 与 `noindex` 的 `/search/` 页面，带真实 `YYYY-MM-DD` `<lastmod>`）；
+  - `robots.txt` 输出 `Allow: /` + `Sitemap: https://jichangf.homes/sitemap.xml`；
   - `rss.xml` 确定性排序覆盖全部 **72 个**规范内容页。
 - **结构化数据对齐**：全站 `FAQPage` JSON-LD 与页面可见 `<h3>` 问答逐字同步；`BreadcrumbList` 全量中文化并与可见面包屑一致；0 HTML 标题层级跳级（`H1→H2→H3→H4`）；0 虚假 `AggregateRating`。
 - **双平台部署就绪**：
-  - **Apache（首选）**：见 [deployment/apache/DEPLOY-APACHE.md](deployment/apache/DEPLOY-APACHE.md)（含 Pagefind `.pf_*` MIME 类型、真实 404 及 HTTPS 301 重写）。
-  - **Cloudflare Pages（备用）**：根目录 `.node-version` 锁定 Node 22，`npm run build` 输出至 `docs/.vitepress/dist`，安全与缓存头见 [docs/public/_headers](docs/public/_headers)（严禁 `X-Robots-Tag: noindex`），详见 [deployment/cloudflare/DEPLOY-CLOUDFLARE.md](deployment/cloudflare/DEPLOY-CLOUDFLARE.md)。
+  - **Cloudflare Pages（零配置直连）**：绑定本仓库 `main` 分支，构建命令填 `npm run build`、输出目录填 `docs/.vitepress/dist`，根目录 `.node-version` 自动启用 Node 22，安全与缓存头见 [docs/public/_headers](docs/public/_headers)（严禁 `X-Robots-Tag: noindex`），详见 [deployment/cloudflare/DEPLOY-CLOUDFLARE.md](deployment/cloudflare/DEPLOY-CLOUDFLARE.md)。
+  - **Apache（独立服务器部署）**：见 [deployment/apache/DEPLOY-APACHE.md](deployment/apache/DEPLOY-APACHE.md)（含 Pagefind `.pf_*` MIME 类型、真实 404 及 HTTPS 301 重写）。
 
 ---
 

@@ -20,6 +20,12 @@ export default defineConfig({
   lastUpdated: false,
   appearance: false,
   sitemap: undefined, // 由 scripts/postbuild.mjs 统一按 indexable 与真实时间戳生成
+  vite: {
+    define: {
+      'process.env.SITE_INDEXABLE': JSON.stringify(process.env.SITE_INDEXABLE ?? ''),
+      'process.env.INDEXABLE': JSON.stringify(process.env.INDEXABLE ?? ''),
+    },
+  },
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/brand/favicon.svg' }],
@@ -77,7 +83,7 @@ export default defineConfig({
     const publishedAt = fm.publishedAt || '2026-12-10';
     const updatedAt = fm.updatedAt || '2026-12-10';
 
-    // 开发期 indexable:false 强制所有页面输出 noindex,nofollow；生产态仅 404 与明确 noindex 页输出 noindex
+    // 生产默认允许规范内容页收录（404 与 /search/ 恒输出 noindex,nofollow）；传 SITE_INDEXABLE=false 时整站锁定 noindex
     const allowIndex = SITE_CONFIG.indexable && !is404 && fm.noindex !== true;
     heads.push(['meta', { name: 'robots', content: allowIndex ? 'index,follow' : 'noindex,nofollow' }]);
 

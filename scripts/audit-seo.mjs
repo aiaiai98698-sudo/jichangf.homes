@@ -134,25 +134,28 @@ function checkDist(targetDir, expectedIndexable) {
   return htmlFiles.length;
 }
 
-// 1. 核验开发期构建产物（indexable: false）
-const devCount = checkDist(distDir, false);
+// 1. 按当前环境开关核验构建产物（生产默认 indexable: true；显式传入 SITE_INDEXABLE=false 时为锁定态）
+const currentIndexable = process.env.SITE_INDEXABLE !== 'false' && process.env.INDEXABLE !== 'false';
+const mainCount = checkDist(distDir, currentIndexable);
 
-// 2. 在隔离临时目录校验生产候选构建（SITE_INDEXABLE=true）
-const tmpProdDir = path.resolve('tmp-prod-dist');
-fs.rmSync(tmpProdDir, { recursive: true, force: true });
+// 2. 在隔离临时目录校验反向开关状态（若主产物为生产态则校验 staging 锁定，反之亦然）
+const oppositeIndexable = !currentIndexable;
+const tmpAltDir = path.resolve('tmp-prod-dist');
+fs.rmSync(tmpAltDir, { recursive: true, force: true });
 try {
   const npxCmd = process.platform === 'win32' ? 'npx.cmd' : 'npx';
+  const altEnvVal = oppositeIndexable ? 'true' : 'false';
   execFileSync(npxCmd, ['vitepress', 'build', 'docs'], {
-    env: { ...process.env, SITE_INDEXABLE: 'true', VP_OUT_DIR: '../tmp-prod-dist' },
+    env: { ...process.env, SITE_INDEXABLE: altEnvVal, INDEXABLE: altEnvVal, VP_OUT_DIR: '../tmp-prod-dist' },
     stdio: 'pipe',
   });
-  execFileSync('node', ['scripts/postbuild.mjs', '--dist', tmpProdDir], {
-    env: { ...process.env, SITE_INDEXABLE: 'true' },
+  execFileSync('node', ['scripts/postbuild.mjs', '--dist', tmpAltDir], {
+    env: { ...process.env, SITE_INDEXABLE: altEnvVal, INDEXABLE: altEnvVal },
     stdio: 'pipe',
   });
-  checkDist(tmpProdDir, true);
+  checkDist(tmpAltDir, oppositeIndexable);
 } finally {
-  fs.rmSync(tmpProdDir, { recursive: true, force: true });
+  fs.rmSync(tmpAltDir, { recursive: true, force: true });
 }
 
-console.log(`audit:seo PASSED — 开发态(${devCount} 页, noindex) 与生产候选隔离构建(index,follow + 完整 Sitemap + 0 FAQ 错位 + 0 死链) 全部通过。`);
+console.log(`audit:seo PASSED — 当前默认态(${mainCount} 页, indexable=${currentIndexable}) 与隔离反向构建(indexable=${oppositeIndexable}, 72条生产Sitemap/0死链/0英文中间面包屑/完整Twitter Card) 全部通过。`);

@@ -97,25 +97,30 @@ function normalizeInternal(href) {
 
 async function main() {
   if (!fs.existsSync(DEV_DIST)) {
-    console.error('错误：缺少开发构建产物，请先执行 npm run build');
+    console.error('错误：缺少构建产物，请先执行 npm run build');
     process.exit(1);
   }
 
+  const currentIndexable = process.env.SITE_INDEXABLE !== 'false' && process.env.INDEXABLE !== 'false';
   let prodDist = prodDistArg;
   let shouldCleanProd = false;
   if (!prodDist) {
-    prodDist = path.join(os.tmpdir(), 'jichangf-v6-prod-check');
-    shouldCleanProd = true;
-    fs.rmSync(prodDist, { recursive: true, force: true });
-    const npxCmd = process.platform === 'win32' ? 'npx.cmd' : 'npx';
-    execFileSync(npxCmd, ['vitepress', 'build', 'docs'], {
-      env: { ...process.env, SITE_INDEXABLE: 'true', VP_OUT_DIR: prodDist },
-      stdio: 'pipe',
-    });
-    execFileSync('node', ['scripts/postbuild.mjs', '--dist', prodDist], {
-      env: { ...process.env, SITE_INDEXABLE: 'true' },
-      stdio: 'pipe',
-    });
+    if (currentIndexable) {
+      prodDist = DEV_DIST;
+    } else {
+      prodDist = path.join(os.tmpdir(), 'jichangf-v6-prod-check');
+      shouldCleanProd = true;
+      fs.rmSync(prodDist, { recursive: true, force: true });
+      const npxCmd = process.platform === 'win32' ? 'npx.cmd' : 'npx';
+      execFileSync(npxCmd, ['vitepress', 'build', 'docs'], {
+        env: { ...process.env, SITE_INDEXABLE: 'true', INDEXABLE: 'true', VP_OUT_DIR: prodDist },
+        stdio: 'pipe',
+      });
+      execFileSync('node', ['scripts/postbuild.mjs', '--dist', prodDist], {
+        env: { ...process.env, SITE_INDEXABLE: 'true', INDEXABLE: 'true' },
+        stdio: 'pipe',
+      });
+    }
   }
 
   try {
@@ -199,7 +204,10 @@ async function main() {
         if (canonicals.length !== 1 || !canonicals[0].startsWith(`${DOMAIN}/`)) canonicalIssues.push({ route, canonicals });
       }
 
-      if (devRobots !== 'noindex,nofollow') robotsIssues.push({ env: 'dev', route, actual: devRobots });
+      const expectedDistRobots = currentIndexable
+        ? (route === '/404.html' || route === '/search/' ? 'noindex,nofollow' : 'index,follow')
+        : 'noindex,nofollow';
+      if (devRobots !== expectedDistRobots) robotsIssues.push({ env: 'dist', route, expected: expectedDistRobots, actual: devRobots });
       const expectedProdRobots = route === '/404.html' || route === '/search/' ? 'noindex,nofollow' : 'index,follow';
       if (prodRobots !== expectedProdRobots) robotsIssues.push({ env: 'prod', route, expected: expectedProdRobots, actual: prodRobots });
 

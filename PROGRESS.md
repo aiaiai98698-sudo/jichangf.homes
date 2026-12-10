@@ -2,7 +2,7 @@
 
 - **当前项目**：`jichangf.homes`（机场翻 JichangF）
 - **当前阶段**：全站主体工程 + Wave 2 万字专题与目录改造 + Wave 3 性能/内容/SEO/UX 四大优化已全部完成并验收通过
-- **索引状态**：`indexable: false`（开发期锁定，隔离生产候选已通过预检）
+- **索引状态**：`indexable: true`（生产索引默认就绪，Cloudflare Pages 零配置适配；预览分支可通过 `SITE_INDEXABLE=false` 锁定）
 
 ## 阶段完成清单
 - **Phase 00–09（已完成）**：完成 8 份知识资料只读解析、结构化 `data/*.json`（34 品牌 / 231 价格行 / 28 客户端 / 45 AI / 48 免费资源 / 567 问答）、`Folio Flow` 视觉与 Logo 工程、34 家品牌页及 7 大栏目体系。

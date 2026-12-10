@@ -1,12 +1,13 @@
-# Apache 首选部署指南与上线后核查清单（仅作本地预备，未执行线上发布）
+# Apache 首选部署指南与上线后核查清单
 
 ## 1. 上线前准备
 1. **构建产物目录**：`docs/.vitepress/dist/`（仅上传构建产物内容，**严禁上传** `reports/`、`data/`、`scripts/` 或 `.env`）。
-2. **授权切换生产索引**：仅当获得用户明确发布授权后，使用生产变量执行完整构建与预检：
+2. **默认生产构建与预检**：
    ```bash
-   SITE_INDEXABLE=true npm run build
+   npm run build
    npm run audit:prelaunch -- --prod-dist docs/.vitepress/dist
    ```
+   *(若仅用于内网/预演环境且需关闭收录，请改用 `SITE_INDEXABLE=false npm run build`。)*
 3. **部署到 Apache 2.4**：
    - 将 `docs/.vitepress/dist/` 下全部文件同步到站点 `DocumentRoot`（如 `/var/www/jichangf.homes/dist`）。
    - 将 `deployment/apache/.htaccess` 复制到站点根目录，或直接将规则合并进 `deployment/apache/jichangf.homes.conf` 对应 `<VirtualHost>`。

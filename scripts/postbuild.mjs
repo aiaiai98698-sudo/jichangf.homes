@@ -19,7 +19,7 @@ for (let i = 0; i < args.length; i++) {
 }
 
 const DOMAIN = 'https://jichangf.homes';
-const INDEXABLE = process.env.SITE_INDEXABLE === 'true';
+const INDEXABLE = process.env.SITE_INDEXABLE !== 'false' && process.env.INDEXABLE !== 'false';
 
 function walkHtml(dir, list = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
