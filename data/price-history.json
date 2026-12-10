@@ -1,0 +1,68 @@
+{
+  "auditedAt": "2026-12-10",
+  "note": "依据 V2.2 与 V23.0 口径：仅记录资料中实际出现的时间快照与版本差异；未记录期间不做线性插值或虚拟趋势。",
+  "snapshots": [
+    {
+      "brandId": "guangsuyun",
+      "brandName": "光速云",
+      "observedDate": "2026-12-09",
+      "source": "vendor_reported",
+      "records": [
+        {
+          "plan": "极速版",
+          "cycle": "月付",
+          "priceCny": 25,
+          "quota": "168GB/月"
+        },
+        {
+          "plan": "轻量版",
+          "cycle": "年付",
+          "priceCny": 99,
+          "quota": "69GB/月"
+        },
+        {
+          "plan": "致敬斯诺克147永久套餐",
+          "cycle": "一次性",
+          "priceCny": 147,
+          "quota": "247GB总量"
+        }
+      ]
+    },
+    {
+      "brandId": "breezenet",
+      "brandName": "微风网络",
+      "observedDate": "2026-12-09",
+      "source": "conflict_archive",
+      "records": [
+        {
+          "plan": "清风版（详细表优先）",
+          "cycle": "年付",
+          "priceCny": 137,
+          "quota": "100GB/月"
+        },
+        {
+          "plan": "月付入门（详细表优先）",
+          "cycle": "月付",
+          "priceCny": 27,
+          "quota": "200GB/月"
+        }
+      ],
+      "historyNote": "附录 A 记录：详细表 137元/年、27元/月 优先，旧摘要留档。"
+    },
+    {
+      "brandId": "civetnet",
+      "brandName": "灵猫网络",
+      "observedDate": "2026-12-09",
+      "source": "conflict_archive",
+      "records": [
+        {
+          "plan": "详细月付入门",
+          "cycle": "月付",
+          "priceCny": 25,
+          "quota": "150GB/月"
+        }
+      ],
+      "historyNote": "附录 A 记录：旧摘要 19 元与详细表 25 元/150GB 冲突，旧摘要保留为历史。"
+    }
+  ]
+}

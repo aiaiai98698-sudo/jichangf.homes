@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="44" viewBox="0 0 210 44" fill="none" role="img" aria-label="机场翻 JichangF">
+  <title>机场翻 JichangF</title>
+  <rect x="2" y="4" width="36" height="36" rx="8" fill="#FCFAF6"/>
+  <path d="M26 4H30C34.4183 4 38 7.58172 38 12V16L26 4Z" fill="#E9A36F"/>
+  <path d="M26 4V12C26 14.2091 27.7909 16 30 16H38" fill="#433568" fill-opacity="0.18"/>
+  <path d="M13 30V14H24.5M13 22H21.5" stroke="#433568" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="25.5" cy="14" r="2.2" fill="#E9A36F"/>
+  <circle cx="22.5" cy="22" r="1.8" fill="#433568"/>
+  <text x="48" y="23" fill="#FCFAF6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="0.04em">机场翻</text>
+  <text x="48" y="36" fill="#E9A36F" font-family="'Inter', 'SF Pro Text', system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.14em">JICHANGF · FOLIO FLOW</text>
+</svg>

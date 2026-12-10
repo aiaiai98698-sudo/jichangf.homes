@@ -1,0 +1,73 @@
+{
+  "auditedAt": "2026-12-10",
+  "sourceFiles": [
+    {
+      "id": "src-brands-v22",
+      "filename": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "role": "品牌母档案 V2.2",
+      "readOnly": true
+    },
+    {
+      "id": "src-gsy",
+      "filename": "主推光速云品牌信息.txt",
+      "role": "第一主推光速云专档",
+      "readOnly": true
+    },
+    {
+      "id": "src-clients-v20",
+      "filename": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "role": "代理客户端知识库 V2.0",
+      "readOnly": true
+    },
+    {
+      "id": "src-ai-v10",
+      "filename": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "role": "AI工具知识库 V1.0",
+      "readOnly": true
+    },
+    {
+      "id": "src-free-v10",
+      "filename": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "role": "免费资源知识库 V1.0",
+      "readOnly": true
+    },
+    {
+      "id": "src-matrix",
+      "filename": "内容矩阵.txt",
+      "role": "内容矩阵 V2.0 规范",
+      "readOnly": true
+    },
+    {
+      "id": "src-charts",
+      "filename": "机场品牌图表样式.txt",
+      "role": "图表样式 V2.0 规范",
+      "readOnly": true
+    },
+    {
+      "id": "src-supp",
+      "filename": "七份知识资料融合补充指令.txt",
+      "role": "旧融合补充规范（供追溯）",
+      "readOnly": true
+    }
+  ],
+  "statistics": {
+    "brandsTotal": 34,
+    "commercialRecommendedCount": 15,
+    "standardOtherCount": 15,
+    "historicalBrandsCount": 4,
+    "rawPriceRowCount": 231,
+    "normalizedPlansCount": 231,
+    "activeVerifiedOnSaleCount": 0,
+    "vendorReportedPlanCount": 155,
+    "historicalPlanCount": 76,
+    "clientsCount": 28,
+    "aiToolsCount": 45,
+    "freeResourcesCount": 48,
+    "crossLibrarySharedEntities": 6,
+    "totalRawArchives": 155,
+    "uniqueEntitiesTotal": 149,
+    "rawKeywordsTotal": 2268,
+    "rawQasTotal": 567,
+    "deduplicatedQasTotal": 567
+  }
+}

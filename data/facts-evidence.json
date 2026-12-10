@@ -1,0 +1,3368 @@
+[
+  {
+    "factId": "guangsuyun-identity",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-plans",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "极速版25元/月168GB/月；轻量版99元/年69GB/月；147元一次性247GB；另有34、68、138、680元月付档",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-network",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-client",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-scenario",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "需要多地区、第三方订阅或多付款周期的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-compare",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "暮光加速、星岛梦、Roxi；分别比较付款周期、额度及设备条件",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-limits",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "99元年付非8.25元实际月付；147元247GB是总额；ChatGPT、Gemini视节点；2.5Gbps是部分套餐标称规格",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-entry",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://sahude.gsyvipaff.com/#/?code=keqgvT5Y`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-offer",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2020年运营（资料记载）；优惠码 AMM；年付入门99元/年、69GB/月，折合8.25元/月；月付入门25元/168GB。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-performance",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 529Mbps；台湾 / 41ms / 114Mbps；新加坡 / 46ms / 387Mbps；日本 / 57ms / 135Mbps；美国 / 143ms / 18Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "guangsuyun-availability",
+    "entityId": "guangsuyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载视节点而定：ChatGPT、Gemini；资料记载支持：Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第79-233行"
+  },
+  {
+    "factId": "twilight-identity",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-plans",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "基础版20元/月120GB；标准40元/月240GB；年付109元70GB/月；一次性219元150GB、529元400GB、959元800GB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-network",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "品牌资料称BGP智能调度及专线级出口，未统一给出协议",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-client",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-scenario",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "需要跨平台办公、周期选择和备用流量的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-compare",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "光速云、全球云、U1S1；比较20元档、年付及一次性档",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-limits",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "muguang5555适用条件未完整提供；真人客服及晚高峰体验属资料描述",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-entry",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://varnexa.twilightaff.com/#/?code=D1LHglg3`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-offer",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2023年运营 ／ 20元/月 120GB/月 ／ 优惠码 `muguang5555`；暮光加速以跨平台、多设备及 BGP 智能调度为资料定位。年付轻量版109元/年、70GB/月，折合约9.08元/月；月付20元/120GB起，并有多档一次性流量与定制套餐。适合关注付费周期、设备覆盖及日常办公的用户。优惠码资料为 muguang5555。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-performance",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 26ms / 509Mbps；台湾 / 40ms / 107Mbps；新加坡 / 43ms / 419Mbps；日本 / 53ms / 150Mbps；美国 / 160ms / 19Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "twilight-availability",
+    "entityId": "twilight",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第234-380行"
+  },
+  {
+    "factId": "flycat-identity",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-plans",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "星耀25元/月150GB；学生版84元/年50GB/月；不限时680元1000GB；另有300、600、1000GB月付与定制",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-network",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料强调亚太及欧美节点；协议与具体线路未统一标注",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-client",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "专属客户端下载登录；第三方订阅政策未明确",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-scenario",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "不想手动导入订阅的初学者及轻度用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-compare",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "隐形人、闪跃、灵猫网络；比较登录方式及年付流量",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-limits",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "不默认兼容Clash；学生版是否有身份门槛及退款条件未记载",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-entry",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.flycataff.com/#/?code=6uq0Xe9y`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-offer",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2023年运营 ／ 年付约7元/月 50GB/月 ／ 优惠码 `flycat888`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-performance",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 21ms / 526Mbps；台湾 / 41ms / 116Mbps；新加坡 / 45ms / 413Mbps；日本 / 54ms / 138Mbps；美国 / 178ms / 14Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "flycat-availability",
+    "entityId": "flycat",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第381-524行"
+  },
+  {
+    "factId": "breezenet-identity",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-plans",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "乘风27元/月200GB、破风57元500GB、御风127元1200GB；清风137元/年100GB/月；一次性200元270GB、370元570GB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-network",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-client",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "原清单未统一明确具体订阅客户端名单",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-scenario",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "需要中高流量、比较入门与年付的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-compare",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "光速云、快狸、一翻云；比较200GB附近与大流量档",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-limits",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "旧摘要7元/月50GB与详细表不同；不能作为当前价格",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-entry",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://edp01.breezenetaff.com/#/?code=t3huofyI`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-offer",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2023年运营（资料记载）；详细表年付137元/100GB每月，折合约11.42元/月；优惠码 flat888。旧摘要7元/月、50GB作为历史记录保留。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-performance",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 546Mbps；台湾 / 40ms / 115Mbps；新加坡 / 43ms / 384Mbps；日本 / 54ms / 131Mbps；美国 / 167ms / 17Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "breezenet-availability",
+    "entityId": "breezenet",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第525-667行"
+  },
+  {
+    "factId": "dalaoyun-identity",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-plans",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "年付折合约5.6元/月、60GB/月，实际年付总价未提供",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-network",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2024年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-client",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "资料列自研客户端及第三方订阅，具体软件未列",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-scenario",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "预算优先、轻量使用并愿意核对付款总额的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-compare",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "闪电鼠、云界线、榴莲云、环球梯；规格接近，不虚构差异",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-limits",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "dly888、季付及以上7折；无完整价表及实测",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-entry",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-offer",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `dly888`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-performance",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "dalaoyun-availability",
+    "entityId": "dalaoyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第668-797行"
+  },
+  {
+    "factId": "xingdaomeng-identity",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-plans",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "月付25元150GB；年付96元60GB/月；一次性100元100GB、300元300GB、600元1000GB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-network",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、1倍流量、多个地区；具体协议未统一给出",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-client",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-scenario",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "多设备、月度与备用流量组合",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-compare",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "光速云、二猫云、SOGO云；比较一次性档与设备资料",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-limits",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "不限设备及平台支持不能视为所有套餐无条件保证",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-entry",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.xingdaomeng.com/#/?code=1TynBYnR`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-offer",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2020年运营 ／ 年付约8元/月 60GB/月 ／ 优惠码 `nmw888`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-performance",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 504Mbps；台湾 / 41ms / 103Mbps；新加坡 / 44ms / 411Mbps；日本 / 57ms / 136Mbps；美国 / 177ms / 18Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "xingdaomeng-availability",
+    "entityId": "xingdaomeng",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第798-943行"
+  },
+  {
+    "factId": "jilianyun-identity",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-plans",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "已知18元/月100GB/月；完整价格表缺失",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-network",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL，2024年运营；具体协议未标注",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-client",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端与第三方客户端资料，具体软件未明确",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-scenario",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "18元预算且关注客户端灵活性的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-compare",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "光年梯；同价多10GB的是光年梯，其他性能不可判定",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-limits",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "ji8888折扣范围未说明；缺原始测速、设备和协议资料",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-entry",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.jlyvipaff.com/#/?code=VM1rKGUu`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-offer",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 18元/月 100GB/月 ／ 优惠码 `ji8888`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-performance",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "jilianyun-availability",
+    "entityId": "jilianyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第944-1070行"
+  },
+  {
+    "factId": "speedworld-identity",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-plans",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "已知25元/月150GB/月；未提供完整套餐表",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-network",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2024年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-client",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-scenario",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "AI办公、日常网络与25元预算比较",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-compare",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "可信云、飞猫云、星岛梦；比较同价额度及客户端",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-limits",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "sss1111规则未详；AI可用性取决于IP、地区及平台规则",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-entry",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-offer",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 25元/月 150GB/月 ／ 优惠码 `sss1111`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-performance",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "speedworld-availability",
+    "entityId": "speedworld",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1071-1202行"
+  },
+  {
+    "factId": "invisible-identity",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-plans",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "白银24元/月144GB；星耀109元/年80GB/月；一次性229元160GB、549元420GB、1199元1TB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-network",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IPLC；协议未标注",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-client",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "原文明确专属客户端，不提供订阅链接",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-scenario",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "偏好登录使用、不需要外部订阅的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-compare",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "飞猫云、SOGO云、梯子云；重点比较是否提供通用订阅",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-limits",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "旧100GB摘要与144GB详表冲突；yxr888、moon80需核对；测速表全空",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-entry",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-offer",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码候选：yxr888、moon80（后者资料称8折，适用范围未标注）。；隐形人以 IPLC 及专属客户端为资料定位，不提供第三方订阅。详细套餐表记录24元/月、144GB，年付109元、80GB/月，另有大流量及一次性套餐。适合偏好登录即用的用户；旧流量记录与优惠码存在差异，不能把品牌宣传的晚高峰表现视为实测。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-performance",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "invisible-availability",
+    "entityId": "invisible",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、HBO Max、Spotify；资料记载视节点而定：Claude、Gemini、TikTok。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1203-1353行"
+  },
+  {
+    "factId": "u1s1-identity",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-plans",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "20元120GB、40元300GB、100元700GB、180元1500GB月付；年付96元60GB/月",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-network",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IPLC、2025年运营、2000Mbps标称带宽",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-client",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "品牌称不限设备同时连接；具体客户端及协议未明确",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-scenario",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "多设备及周期大流量研究",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-compare",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "暮光加速、全球云；比较20元与40元档",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-limits",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "旧1000GB一次性包未在详细表出现；不得作为在售；akaka规则未详",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-entry",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.vipaff.cc/#/?code=xhX5X22f`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-offer",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2025年运营 ／ 20元/月 120GB/月 ／ 优惠码 `akaka`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-performance",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 24ms / 538Mbps；台湾 / 39ms / 107Mbps；新加坡 / 46ms / 414Mbps；日本 / 57ms / 133Mbps；美国 / 134ms / 20Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "u1s1-availability",
+    "entityId": "u1s1",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1354-1499行"
+  },
+  {
+    "factId": "weitu-identity",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-plans",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "常规19.90元/月150GB；限时14.9元100GB；年付120元75GB/月及限量79.90元45GB/月；一次性100/160/340元对应100/200/500GB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-network",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IPLC、Trojan及1倍流量",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-client",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "品牌称不限设备，具体客户端兼容名单未给出",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-scenario",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "希望比较活动价格与常规档的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-compare",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "无忧链接、闪跃、光速云；比较活动限制及固定套餐",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-limits",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "weitu666规则未详；限时、限量档不能默认长期在售",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-entry",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.v2yunvipaff.com/#/?code=xIutqOBA`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-offer",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2023年运营（资料记载）；14.9元/月、100GB为节假日限时档；常规普通版19.90元/月、150GB；优惠码 weitu666。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-performance",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 500Mbps；台湾 / 37ms / 100Mbps；新加坡 / 44ms / 414Mbps；日本 / 56ms / 147Mbps；美国 / 179ms / 17Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "weitu-availability",
+    "entityId": "weitu",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1500-1647行"
+  },
+  {
+    "factId": "guangnianti-identity",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-plans",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "已知18元/月110GB/月；未提供完整套餐表",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-network",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2025年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-client",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端与第三方订阅；具体兼容软件需核对",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-scenario",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "18元预算、关注10GB额度差异与协议的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-compare",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "极连云；同价多10GB，仅比较名义流量",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-limits",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "gnt6666规则未详；AI与流媒体为场景资料而非实测",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-entry",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.gntaff.com/#/?code=X1FoxjGE`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-offer",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2025年运营 ／ 18元/月 110GB/月 ／ 优惠码 `gnt6666`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-performance",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "guangnianti-availability",
+    "entityId": "guangnianti",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1648-1775行"
+  },
+  {
+    "factId": "kuaili-identity",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-plans",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "15元50GB、22元100GB、35元250GB、95元500GB、180元1TB月付；120元年付30GB周期未知",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-network",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列内网穿透专线、VLESS及多地区",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-client",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-scenario",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "希望核对客户端权益、月度流量和优惠的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-compare",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "光速云、极连云、小明Cloud；比较通用订阅条件",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-limits",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "年付30GB不能写成每月；kl888八折、kuaili101三年六折条件需核对",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-entry",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://work.kuailicloud.cc/#/?code=AiqyM8oG`；`https://https://work.kuailicloud.cc/#/?code=AiqyM8oG`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-offer",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "优惠码：kl888 八折折扣，三年付六折优惠码kuaili101",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-performance",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "kuaili-availability",
+    "entityId": "kuaili",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1776-1933行"
+  },
+  {
+    "factId": "ermaoyun-identity",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-plans",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "白猫20元/月130GB；年付89元60GB/月；一次性99元100GB；月付另有230、430、850GB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-network",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS及多设备宣传",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-client",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "定制客户端；具体通用订阅范围未明确",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-scenario",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "希望对比低预算年付、日常月付及备用包的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-compare",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "星岛梦、暮光加速、无忧链接；比较20元附近及一次性",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-limits",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "ermao5555适用未详；Claude、Gemini视节点",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-entry",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-offer",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2023年运营 ／ 20元/月 130GB/月 ／ 优惠码 `ermao5555`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-performance",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 481Mbps；台湾 / 41ms / 118Mbps；新加坡 / 46ms / 407Mbps；日本 / 53ms / 143Mbps；美国 / 134ms / 17Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "ermaoyun-availability",
+    "entityId": "ermaoyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Claude、Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第1934-2077行"
+  },
+  {
+    "factId": "roxi-identity",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-plans",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "VIP月18.75元、季51元、年180元，300GB/月；SVIP月37.50元、季95.62元、年360元，800GB/月；免费档每日限额未知",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-network",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-client",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-scenario",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "比较免费体验、设备权益及两级付费产品的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-compare",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "光速云、U1S1；比较月度流量、设备及付款总额",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-limits",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "优惠为页面记录；年付原价未给；48小时退款完整条款未提供；邀请码leon非已知折扣",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-entry",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://www.roxi123.us/leon`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-offer",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "用户反馈记载邀请码 leon；实际优惠金额及条件未确认",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-performance",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "roxi-availability",
+    "entityId": "roxi",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "VIP页面标注Netflix及ChatGPT；SVIP页面宣传4K及全区AI；免费档未展示该权益。未独立测试。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2078-2314行"
+  },
+  {
+    "factId": "xiaoming-cloud-identity",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-plans",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "月付5元600GB、7.9元1500GB、16元3000GB；365天20元600GB、40元2000GB均全年总量",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-network",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-client",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "资料列Clash、Shadowrocket第三方订阅",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-scenario",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "关注低价大流量或全年低频用量的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-compare",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "快狸、光速云；区分月重置和全年总量",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-limits",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "不得把365天600GB写成每月600GB；xm688条件未知",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-entry",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://gs.xiaomingtg.com`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-offer",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营、优惠码 xm688",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-performance",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 429Mbps；台湾 / 31ms / 104Mbps；新加坡 / 36ms / 287Mbps；日本 / 67ms / 105Mbps；美国 / 123ms / 12Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "xiaoming-cloud-availability",
+    "entityId": "xiaoming-cloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载视节点而定：ChatGPT、Gemini；资料记载支持：Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2315-2461行"
+  },
+  {
+    "factId": "worryfree-identity",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-plans",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "舒心19元/月100GB；MINI79元/年40GB/月；一次性108元100GB、298元300GB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-network",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-client",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-scenario",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "轻量使用、备用网络和简单登录需求",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-compare",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "灵猫网络、飞猫云、二猫云；比较入门及年付",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-limits",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "wuyou666适用未知；第三方订阅冲突需核对",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-entry",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-offer",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2025年运营 ／ 19元/月 100GB/月 ／ 优惠码 `wuyou666`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-performance",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 531Mbps；台湾 / 41ms / 107Mbps；新加坡 / 42ms / 418Mbps；日本 / 55ms / 147Mbps；美国 / 145ms / 17Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "worryfree-availability",
+    "entityId": "worryfree",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2462-2607行"
+  },
+  {
+    "factId": "firefly-identity",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-plans",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "Lite25元150GB、Plus45元300GB、Blaze85元600GB、Nova150元1000GB月付；96元年付60GB/月；100元100GB一次性",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-network",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IPLC、VLESS及港新日美原生IP宣传",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-client",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-scenario",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "关注登录便利、产品等级及旧价变化的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-compare",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "闪跃、飞猫云；比较年付及登录政策",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-limits",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "两个推广入口；2026-08-09多周期价格属历史；firefly八折且年付版不适用",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-entry",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://vip02.fireflyaff.com/#/?code=2n7VURre`；`https://vip02.fireflyaff.com/#/?code=jTp9wSgZ`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-offer",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码：firefly；**折扣：**8折；限制：（年付版不适用）。；历史资料：2026-08-09记录 IPLC + VLESS，团队年限宣传、原生IP、支付宝/USDT（无微信）；优惠码 firefly（新用户8折）、季9折/半年85折/年8折及叠加说法均为历史资料，当前规则未提供完整说明。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-performance",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 547Mbps；台湾 / 39ms / 135Mbps；新加坡 / 42ms / 445Mbps；日本 / 57ms / 147Mbps；美国 / 143ms / 30Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "firefly-availability",
+    "entityId": "firefly",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2608-2784行"
+  },
+  {
+    "factId": "yuzoucloud-identity",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-plans",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "历史96元/年起，月流量和完整现行套餐未知",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-network",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "历史资料列VLESS、60+节点及三网优化",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-client",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "使用方式未提供",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-scenario",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "查询旧品牌信息、准备核验续费或替代方案的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-compare",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "梯子云、星岛梦；仅作为资料结构参考，不做现行价对比",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-limits",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "YUZHOU553历史新客八折；无当前价表、测试或客户端；不得认定停运",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-entry",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-offer",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码：YUZHOU553（历史资料称新用户8折）",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-performance",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "yuzoucloud-availability",
+    "entityId": "yuzoucloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "支持：未提供完整说明；视节点而定：未提供完整说明。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2785-2917行"
+  },
+  {
+    "factId": "civetnet-identity",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-plans",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "Small25元/月150GB、Big45元/月300GB；季付Big125元300GB/月；85元年付45GB/月、195元150GB/月、295元300GB/月",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-network",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列1倍流量与多地区；协议未标注",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-client",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "专属客户端登录，不提供订阅链接",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-scenario",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "不需要通用订阅、希望比较同额度不同周期的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-compare",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "飞猫云、无忧链接、隐形人；比较年付小包及客户端",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-limits",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "旧19元月付与详表25元不同；lmao888/lingmao优惠候选",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-entry",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://vip01.civetnet.com/#/?code=Xn87CtPJ`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-offer",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码候选：lmao888、lingmao（后者资料称8折、年付小包不适用）。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-performance",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 492Mbps；台湾 / 40ms / 109Mbps；新加坡 / 46ms / 409Mbps；日本 / 57ms / 147Mbps；美国 / 164ms / 19Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "civetnet-availability",
+    "entityId": "civetnet",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第2918-3059行"
+  },
+  {
+    "factId": "yifanyun-identity",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-plans",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "20元150GB、35元350GB、55元600GB、95元1.2TB月付；98元年付60GB/月；一次性100元100GB、200元250GB、400元500GB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-network",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-client",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-scenario",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "关心协议选择、大流量与一次性包的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-compare",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "U1S1、微风网络、星岛梦；比较流量与协议资料",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-limits",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "1FLYYUN九折适用范围未详；0丢包及2Gbps属宣传",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-entry",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-offer",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2025年运营；20元/月、150GB；优惠码1FLYYUN（9折）。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-performance",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 477Mbps；台湾 / 40ms / 117Mbps；新加坡 / 42ms / 390Mbps；日本 / 53ms / 136Mbps；美国 / 180ms / 20Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "yifanyun-availability",
+    "entityId": "yifanyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3060-3199行"
+  },
+  {
+    "factId": "sogoyun-identity",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-plans",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "基础25元150GB、优选45元350GB、强化80元550GB、顶配150元1.1TB月付；98元年付60GB/月；一次性120/220/450/850元对应120/250/500GB/1TB",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-network",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、BGP、VLESS、15个国家和地区",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-client",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-scenario",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "偏好自研客户端、比较一次性档和多设备的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-compare",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "可信云、速界、全球云；比较25元档及订阅政策",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-limits",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "SOGO10000与sss777为候选；路由器具体支持未知",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-entry",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.sogoyunaff.cc/#/?code=327Vs0w7`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-offer",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码候选：SOGO10000、sss777（前者资料称9折、限制未标注）。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-performance",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 26ms / 488Mbps；台湾 / 39ms / 118Mbps；新加坡 / 43ms / 401Mbps；日本 / 57ms / 137Mbps；美国 / 140ms / 17Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "sogoyun-availability",
+    "entityId": "sogoyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、TikTok；资料记载视节点而定：Claude、Gemini、HBO Max、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3200-3343行"
+  },
+  {
+    "factId": "kexinyun-identity",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-plans",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "已知25元/月150GB；完整套餐未提供",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-network",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2024年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-client",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "资料列第三方客户端支持，软件名单与自研情况未给",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-scenario",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "需要同价位、协议与订阅资料比较的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-compare",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "速界、SOGO云；以已知同价规格和订阅政策比较",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-limits",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "kkk333规则未详；AI与流媒体明确缺统一实测",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-entry",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.kosingaff.com/#/register?code=UYDtNlCY`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-offer",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 25元/月 150GB/月 ／ 优惠码 `kkk333`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-performance",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "kexinyun-availability",
+    "entityId": "kexinyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3344-3471行"
+  },
+  {
+    "factId": "flashleap-identity",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-plans",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "闪动24元150GB、飞跃44元300GB、瞬移84元600GB、跃迁134元1000GB月付；96元年付60GB/月",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-network",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "品牌资料列IPLC、骨干网及原生IP宣传；协议未标注",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-client",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "专属客户端登录，不提供订阅链接",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-scenario",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "关注月付档位和轻量年付、偏好登录使用的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-compare",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "Firefly、飞猫云、隐形人；比较付款及优惠规则",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-limits",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "shanyue八折仅适用四档月付命名产品，年付不适用；晚高峰宣传非实测",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-entry",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://vip02.flashleapaff.com/#/?code=3lgzm9mm`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-offer",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码：shanyue；**折扣：**8折；限制：（仅限闪动 / 飞跃 / 瞬移 / 跃迁，年付版不适用）。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-performance",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 548Mbps；台湾 / 38ms / 110Mbps；新加坡 / 44ms / 383Mbps；日本 / 53ms / 144Mbps；美国 / 143ms / 18Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "flashleap-availability",
+    "entityId": "flashleap",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3472-3611行"
+  },
+  {
+    "factId": "globalcloud-identity",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-plans",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "20元120GB、40元300GB、100元700GB、180元1500GB月付；99元年付59GB/月；一次性100元100GB、360元400GB、700元800GB；定制680元500GB/月",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-network",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-client",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "专属客户端，无订阅链接",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-scenario",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "关注多周期产品与协议资料的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-compare",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "暮光加速、U1S1；20元档及一次性区别",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-limits",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "qq88/qqy7777候选；2Gbps+为资料规格；协议不代表订阅",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-entry",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://guangs.gcvipaff.com/#/?code=Ov2nvU9C`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-offer",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码候选：qq88、qqy7777（前者资料称8折、限制未标注）。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-performance",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 489Mbps；台湾 / 37ms / 117Mbps；新加坡 / 45ms / 430Mbps；日本 / 55ms / 133Mbps；美国 / 138ms / 18Mbps。无本站独立原始证据。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "globalcloud-availability",
+    "entityId": "globalcloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3612-3755行"
+  },
+  {
+    "factId": "shandianshu-identity",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-plans",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "年付折合约5.6元/月60GB/月；实际总价未提供",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-network",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2024年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-client",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端与第三方订阅；具体软件未知",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-scenario",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "低预算且需要核对优惠条件的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-compare",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "大佬云、云界线、榴莲云、环球梯；同规格档位",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-limits",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "sd88、季付及以上7折；无完整价格与实测",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-entry",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://qwerty.shandianshuaff.com/#/?code=rUE75iYh`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-offer",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `sd88`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-performance",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "shandianshu-availability",
+    "entityId": "shandianshu",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3756-3882行"
+  },
+  {
+    "factId": "yunjiexian-identity",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-plans",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "年付折合约5.6元/月60GB/月，实际付款总额未给",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-network",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2024年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-client",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端及第三方订阅，具体软件未知",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-scenario",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "对比低价年付且需要确认入口与优惠的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-compare",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "大佬云、闪电鼠、环球梯；对照同规格及实际权益",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-limits",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "yjx888及季付以上7折；两个入口保留原格式，不自行选为有效",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-entry",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://qwerty.yunjiexianaff.com/?code=aycnwNUi`；`https://qwerty.yunjiexianaff.com/?code=HBaZ91c6`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-offer",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `yjx888`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-performance",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "yunjiexian-availability",
+    "entityId": "yunjiexian",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第3883-4010行"
+  },
+  {
+    "factId": "liulianyun-identity",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-plans",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "年付折合约5.6元/月60GB/月；总价未知",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-network",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL，2024年运营；协议未统一提供",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-client",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端及第三方订阅资料，具体软件未给",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-scenario",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "轻量预算且愿意先查协议及客户端的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-compare",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "大佬云、闪电鼠、云界线、环球梯；重点核对协议",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-limits",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "ll88及季付以上7折；不借用其他品牌VLESS资料",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-entry",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://qwerty.liulianyunaff.com#/?code=hS5pvbfE`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-offer",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `ll88`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-performance",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "liulianyun-availability",
+    "entityId": "liulianyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4011-4137行"
+  },
+  {
+    "factId": "shenxing-identity",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-plans",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "年付折合约14元/月120GB/月；实际年付总额及月付未知",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-network",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2024年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-client",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端与第三方订阅，具体软件未知",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-scenario",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "比60GB轻量档需要更多流量但仍关注预算的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-compare",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "大佬云、梯子云、暮光加速；对照年付折算与实际月付",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-limits",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "xs0077、新客7折条件未明；不得把折合14元当月付",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-entry",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://qwerty.shenxingaff.com/#/?code=gawDQqVE`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-offer",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 年付约14元/月 120GB/月 ／ 优惠码 `xs0077`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-performance",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "shenxing-availability",
+    "entityId": "shenxing",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4138-4263行"
+  },
+  {
+    "factId": "huanqiuti-identity",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-plans",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "年付折合约5.6元/月60GB/月，实际总价未给",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-network",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS，2024年运营",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-client",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "自研客户端及第三方订阅，具体软件未知",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-scenario",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "预算优先、关注续费及入口准确性的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-compare",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "大佬云、闪电鼠、云界线、榴莲云；按真实条款比较",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-limits",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "HQ66及季付以上7折；原链接不带Hash，需原样保留",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-entry",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://qwerty.huanqiutiaff.com/?code=9I4KRNPH`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-offer",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `HQ66`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-performance",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "huanqiuti-availability",
+    "entityId": "huanqiuti",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4264-4390行"
+  },
+  {
+    "factId": "tiziyun-identity",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-plans",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "年付折合约7.4元/月60GB/月；完整价表未给",
+    "status": "user_supplied；在售未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-network",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传",
+    "status": "vendor_reported / user_supplied",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-client",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "全平台自研客户端与通用订阅，具体软件格式仍待核对",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-scenario",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "兼顾简单登录和第三方配置的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-compare",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "隐形人、飞猫云、光速云；比较客户端政策",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-limits",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "tiziyun规则未知；带宽与冗余不是用户测速",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-entry",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-offer",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "**基础数据**：2025年运营 ／ 年付约7.4元/月 60GB/月 ／ 优惠码 `tiziyun`",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-performance",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "tiziyun-availability",
+    "entityId": "tiziyun",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4391-4522行"
+  },
+  {
+    "factId": "lingdongcloud-identity",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-plans",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "历史20元100GB/月、99元年付70GB/月；另有300GB、700GB、1.5T周期套餐及199元150G等一次性包",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-network",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-client",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "当前客户端与订阅支持未知",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-scenario",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "研究历史价格、旧测试差异及续费核查的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-compare",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "浪网、边缘节点；仅比较同日期历史记录",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-limits",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "2026-07-20/21第三方摘要无完整证据；旧链接和价格不视为当前",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-entry",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://varnexa.lingdongaff.com/#/?code=wZvEhEoI`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-offer",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码：未提供",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-performance",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "2026-07-20/21 历史第三方摘要：珠海联通9Gbps、60测速/60解锁；20–80MB/s、HTTPS延迟偏高，原始完整证据缺失。",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "lingdongcloud-availability",
+    "entityId": "lingdongcloud",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4523-4684行"
+  },
+  {
+    "factId": "wavenet-identity",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-plans",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "历史月付30元入门流量未知、70元450G、120元800G、200元2000G；年付119元80G/月；一次性239元180G等",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-network",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "2026-08-09历史资料标IEPL，具体协议未知",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-client",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "客户端、设备与订阅未提供",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-scenario",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "希望查询历史大流量及付款周期的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-compare",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "灵动云、边缘节点；同日历史价格研究",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-limits",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "入门档流量缺失；无独立测量或当前在售证据",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-entry",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://varnexa.wavenetaff.com/#/?code=xwAM4tTd`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-offer",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码：未提供",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-performance",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "wavenet-availability",
+    "entityId": "wavenet",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4685-4843行"
+  },
+  {
+    "factId": "edgenova-identity",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌 → 服务类别",
+    "value": "网络订阅 / 代理服务；不是机场航空设施",
+    "status": "编辑分类",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-plans",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌 → 提供 → 套餐",
+    "value": "历史15元72G/月限时档；25元120G、50元250G、100元500G、200元1000G月付；108元年付45G/月限时",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-network",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌 → 线路 / 协议 / 地区",
+    "value": "历史资料列高速直连/IPLC及多线路自动分配",
+    "status": "historical",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-client",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → 客户端 / 订阅条件",
+    "value": "具体客户端、协议、设备条件未给",
+    "status": "依实际套餐及资料条件",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-scenario",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "资料特征 → 用户研究场景",
+    "value": "需要查询历史产品与核对当前活动的用户",
+    "status": "编辑分析；非实际用户调查",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-compare",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌 → 可比对象",
+    "value": "灵动云、浪网；同日历史价格；不能作为当前价格榜",
+    "status": "编辑选题；非性能排名",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-limits",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "事实 → 限制条件",
+    "value": "TH888八折属历史；限时档不默认在售；无现行测试",
+    "status": "待核实 / 历史 / 条件说明",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-entry",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌 → 原始注册或推广入口",
+    "value": "`https://work.edgenovaaff.cc/#/register?code=cl3iB5YG`",
+    "status": "原文保留；有效性及归属未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-offer",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌 → 优惠码 / 邀请码",
+    "value": "- 优惠码：TH888（8 折）；- 提供新用户优惠码。",
+    "status": "原始记录；适用范围与时效须核对",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-performance",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌 → 性能记录",
+    "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "status": "历史文字记录 / 未测试；非本站独立实测",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  },
+  {
+    "factId": "edgenova-availability",
+    "entityId": "edgenova",
+    "entityType": "brand",
+    "relation": "品牌或套餐 → AI / 流媒体资料",
+    "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "status": "品牌资料 / 历史 / 未核验",
+    "sourceRef": "推广机场品牌清单 V2.2 第4844-4978行"
+  }
+]

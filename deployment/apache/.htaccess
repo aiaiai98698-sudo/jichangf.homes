@@ -1,0 +1,53 @@
+# Apache 首选静态部署配置 — 机场翻 JichangF (jichangf.homes)
+DirectoryIndex index.html
+Options -Indexes +FollowSymLinks
+
+# 字符集与 MIME（含 Pagefind 中文检索分片文件类型）
+AddDefaultCharset UTF-8
+AddType application/xml .xml
+AddType text/plain .txt
+AddType image/svg+xml .svg
+AddType application/wasm .wasm
+AddType application/javascript .js .mjs
+AddType text/css .css
+AddType application/octet-stream .pf_meta .pf_fragment .pf_index .pagefind
+
+# 真实 404 错误页（严禁将未知路径回写至首页 200）
+ErrorDocument 404 /404.html
+
+# HTTPS 与规范域名跳转（正式上线按环境启用；DirectoryIndex 默认将目录型路由如 /brands/guangsuyun/ 映射至 index.html）
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.jichangf\.homes$ [NC]
+  RewriteRule ^ https://jichangf.homes%{REQUEST_URI} [R=301,L]
+
+  # cleanUrls 目录型 URL 支持
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.*)$ $1.html [L]
+</IfModule>
+
+# 安全响应头
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^(sitemap\.xml|rss\.xml)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <Files "robots.txt">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </Files>
+  <FilesMatch "\.(js|css|svg|png|webp|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# 压缩传输
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>

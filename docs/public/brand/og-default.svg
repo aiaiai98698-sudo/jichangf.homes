@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FCFAF6"/>
+  <rect x="40" y="40" width="1120" height="550" rx="20" fill="#FFFFFF" stroke="#E2DCE6" stroke-width="2"/>
+  <path d="M980 40H1140C1151.05 40 1160 48.9543 1160 60V220L980 40Z" fill="#E9A36F" fill-opacity="0.22"/>
+  <path d="M980 40V180C980 202.091 997.909 220 1020 220H1160" stroke="#E9A36F" stroke-width="3"/>
+  <rect x="88" y="96" width="84" height="84" rx="18" fill="#433568"/>
+  <path d="M148 96H154C163.941 96 172 104.059 172 114V120L148 96Z" fill="#E9A36F"/>
+  <path d="M114 156V120H140M114 138H133" stroke="#FCFAF6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="142" cy="120" r="4.5" fill="#E9A36F"/>
+  <text x="196" y="138" fill="#292536" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="42" font-weight="700">机场翻 JichangF</text>
+  <text x="196" y="176" fill="#786D8A" font-family="'Inter', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="0.14em">FIND · FACTS · FLEXIBILITY · FORWARD</text>
+  <text x="88" y="280" fill="#433568" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700">翻开网络新一页，发现更多好选择</text>
+  <text x="88" y="346" fill="#292536" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26">机场推荐 · 34家品牌研究 · 套餐价格比较 · 换机场检查 · 客户端与网络百科</text>
+  <rect x="88" y="420" width="220" height="56" rx="10" fill="#433568"/>
+  <text x="198" y="456" text-anchor="middle" fill="#FCFAF6" font-family="'PingFang SC', sans-serif" font-size="22" font-weight="600">F-Find 精选推荐</text>
+  <rect x="328" y="420" width="220" height="56" rx="10" fill="#F0EBF5" stroke="#433568" stroke-width="1.5"/>
+  <text x="438" y="456" text-anchor="middle" fill="#433568" font-family="'PingFang SC', sans-serif" font-size="22" font-weight="600">F-Fare 套餐研究</text>
+  <rect x="568" y="420" width="220" height="56" rx="10" fill="#F0EBF5" stroke="#433568" stroke-width="1.5"/>
+  <text x="678" y="456" text-anchor="middle" fill="#433568" font-family="'PingFang SC', sans-serif" font-size="22" font-weight="600">F-Flip 换机场中心</text>
+  <rect x="808" y="420" width="240" height="56" rx="10" fill="#E9A36F" fill-opacity="0.22" stroke="#E9A36F" stroke-width="1.5"/>
+  <text x="928" y="456" text-anchor="middle" fill="#292536" font-family="'PingFang SC', sans-serif" font-size="22" font-weight="600">F-Facts 事实与证据</text>
+  <text x="88" y="544" fill="#786D8A" font-family="'Inter', system-ui, sans-serif" font-size="20">https://jichangf.homes · Folio Flow Editorial &amp; Consumer Discovery</text>
+</svg>

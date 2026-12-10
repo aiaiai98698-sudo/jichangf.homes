@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="36" viewBox="0 0 148 36" fill="none" role="img" aria-label="机场翻">
+  <title>机场翻 JichangF</title>
+  <rect x="2" y="3" width="30" height="30" rx="7" fill="#433568"/>
+  <path d="M22 3H25C28.866 3 32 6.13401 32 10V13L22 3Z" fill="#E9A36F"/>
+  <path d="M11 25V11H20.5M11 18H18" stroke="#FCFAF6" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="21" cy="11" r="1.8" fill="#E9A36F"/>
+  <text x="40" y="20" fill="#292536" font-family="'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="15.5" font-weight="700">机场翻</text>
+  <text x="40" y="31" fill="#786D8A" font-family="'Inter', system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="0.1em">JICHANGF</text>
+</svg>
